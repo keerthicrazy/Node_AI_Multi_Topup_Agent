@@ -1,0 +1,18 @@
+{
+  "name": "crytonix-multi-agent-topup-claude",
+  "version": "1.0.0",
+  "description": "Crytonix AI Workshop: a simple multi-agent system for mobile top-ups (supervisor + Topup and Refunds specialists) with Claude in Node.js. Instructor / Author: Keerthivasan",
+  "author": "Keerthivasan",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node main.js",
+    "ui": "node server.js",
+    "demo": "node main.js \"Please recharge my number 9876543210 with the ₹299 plan. Also my top-up TX1001 failed but money was debited, please refund it.\" && node main.js \"Refund my top-up TX1003, it failed.\" && node main.js \"What is the balance on 9123456780?\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.12.0",
+    "dotenv": "^18.0.0",
+    "express": "^5.1.0"
+  }
+}
